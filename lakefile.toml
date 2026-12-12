@@ -4,3 +4,8 @@ defaultTargets = ["Advent2023"]
 
 [[lean_lib]]
 name = "Advent2023"
+
+[[require]]
+scope = "leanprover-community"
+name = "mathlib"
+rev = "stable"
